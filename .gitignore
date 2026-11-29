@@ -1,0 +1,6 @@
+# keys are Shaka's hands only — never commit them
+*.env
+!keys.example.env
+.ohana-keys
+__pycache__/
+*.pyc
