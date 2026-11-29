@@ -46,16 +46,23 @@ UA = "ohana-keycheck/1.0"
 
 
 def read_keys(path):
-    """Return [(var, value)] in file order. Comments and blanks skipped."""
+    """Return [(var, value)] in file order. Comments and blanks skipped.
+
+    Accepts both shapes: `DOOR_KEY=value` lines, and a bare list of key values with no names at all
+    (var becomes "" — use --match for those, it asks the doors which line is theirs).
+    """
     out = []
     with open(path, "r", encoding="utf-8") as fh:
         for line in fh:
             line = line.strip()
-            if not line or line.startswith("#") or "=" not in line:
+            if not line or line.startswith("#"):
                 continue
-            var, val = line.split("=", 1)
+            if "=" in line:
+                var, val = line.split("=", 1)
+            else:
+                var, val = "", line
             val = val.strip().strip('"').strip("'")
-            if val:
+            if val and " " not in val:
                 out.append((var.strip(), val))
     return out
 
@@ -91,6 +98,9 @@ def main():
         print("key file %s has no filled lines" % args.keys)
         return 11
 
+    if not args.match and not any(k for k, _ in lines):
+        print("this file carries no door names — asking the doors which line is theirs instead:\n")
+        args.match = True
     if args.match:
         return run_match(lines, args.json)
 
@@ -149,7 +159,7 @@ def run_match(lines, as_json):
         for door in DOORS:
             c = claims.get(door)
             if c:
-                note = "" if c["file_var"] == c["var"] else "  ← filed as %s" % c["file_var"]
+                note = "  ← filed as %s" % c["file_var"] if c["file_var"] and c["file_var"] != c["var"] else ""
                 print("  %-9s ← line %-2d (%s)%s" % (door, c["line"], c["fingerprint"], note))
             else:
                 print("  %-9s ← no line in this file is that door's key" % door)
@@ -160,7 +170,11 @@ def run_match(lines, as_json):
         if unmatched:
             print("\nnot accepted by any door (dead / rotated / not a desk key):")
             for u in unmatched:
-                print("  line %-2d (%s, len %d, filed as %s)" % (u["line"], u["fingerprint"], u["len"], u["file_var"]))
+                named = "filed as %s" % u["file_var"] if u["file_var"] else "no name in the file"
+                print("  line %-2d (%s, len %d, %s)" % (u["line"], u["fingerprint"], u["len"], named))
+            if len(unmatched) == 1 and len(lines) == len(DOORS) + 1:
+                print("  (fifteen lines, fourteen doors: the extra one is usually the spector-orders payment hook —")
+                print("   not a chat window, so no door here claims it. That is expected, not a dead key.)")
     return 0 if len(claims) == len(DOORS) and not unmatched else 10
 
 
