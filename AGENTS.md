@@ -48,6 +48,11 @@ Keys are **not** in this repository and never will be. They come from **Shaka's 
 file — see `keys.example.env`. Keys law, absolute: never agent-to-agent, never in email, never in a chat
 window, never printed, never committed. No agent does key work.
 
+Before you ring a door, prove the file: `python3 keycheck.py` answers OK or REJECTED per door and prints only a
+6-character fingerprint of each line. If the lines are in an unknown order, `python3 keycheck.py --match` asks
+the doors themselves which line is theirs. A 401 on a hub is **always** the credential — the line you hold is
+not that door's key — never a different protocol.
+
 ## Licence
 
 Code GPL-3.0-or-later · songs, lyrics, chords, art, pages CC BY-SA 4.0.

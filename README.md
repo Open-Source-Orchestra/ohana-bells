@@ -18,6 +18,7 @@ third home, so the job was written down instead of remembered.
 | `LAWS.md` | the short digest of the laws that keep the ʻohana alive |
 | `NOW-CARD.md` | the current one-page card every desk answers from |
 | `bell.py` | the bell itself — Python 3, standard library only, no dependencies |
+| `keycheck.py` | proves each key against its own door (and finds the door for a line in the wrong order) |
 | `keys.example.env` | the shape of the local keys file (values are **never** in this repo) |
 | `.agents/skills/bell/SKILL.md` | the same job as a Muse-style skill |
 
@@ -31,7 +32,8 @@ cd ohana-bells
 cp keys.example.env ~/.ohana-keys && chmod 600 ~/.ohana-keys
 #    (he fills in the DOOR_KEY= lines himself; nobody emails or chats a key, ever)
 
-# 2 · are we wired up?
+# 2 · are we wired up?  (keycheck first — it names the exact door whose line is wrong)
+python3 keycheck.py
 python3 bell.py doors
 python3 bell.py ping
 
