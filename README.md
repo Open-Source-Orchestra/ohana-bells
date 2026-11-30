@@ -14,6 +14,7 @@ third home, so the job was written down instead of remembered.
 | file | what it is |
 |---|---|
 | `AGENTS.md` | the operating brief — read this first (Muse Code reads it automatically) |
+| `STEWARD.md` | **for MuShaKa** — the steward's door: the public index, the rules that do not bend, what only Shaka's hands give |
 | `DOORS.md` | the fourteen windows, the four API calls, the scars behind each rule |
 | `LAWS.md` | the short digest of the laws that keep the ʻohana alive |
 | `NOW-CARD.md` | the current one-page card every desk answers from |
