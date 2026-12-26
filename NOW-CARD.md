@@ -18,11 +18,14 @@ Shaka in the third person. Never promise slots, payments or acceptance.
 - 16 Dec–10 Jan · Giveth Winter Quadratic Funding; we are getting ready, no asks (opensourceorchestra.org/giveth).
 - 18–19 Dec Nomad Market · 26–27 Dec hackathon at 4Seas (ethchiangmai.com).
 
-**The 2027 road** — the organisers' own dates; **none of them is an Open Source Orchestra slot, stage or
-budget** (we hope to play open circles): 23–30 Mar Edge City Bhutan (Paro & Thimphu) · 12–15 Apr EthCC[10] and
-14–16 Apr ETHGlobal Cannes · 15 May–12 Jun Edge City NY · 28–30 May ETHPrague (where the orchestra was born in
-2022) · 14–16 Jun ETHConf and ETHGlobal New York · 23–25 Aug ETHGlobal Tokyo · 12–14 Oct Devcon IX Lisbon
-(devcon.org/lisbon) · 14–16 Oct ETHGlobal Lisbon. Every ETHGlobal date: ethglobal.com/events.
+**The 2027 road** *(road updated 26 Dec 2026 on Shaka's word)* — organisers' dates where announced; **none of
+them is an Open Source Orchestra slot, stage or budget** (we hope to play open circles): ZuForest City launch
+(dates pending) · 12–15 Apr EthCC[10] and 14–16 Apr ETHGlobal Cannes · 14 May–13 Jun Edge City NY (Hudson, NY) ·
+28–30 May ETHPrague (where the orchestra was born in 2022) · 14–16 Jun ETHGlobal New York (ETHConf 14–15 Jun) ·
+23–25 Aug ETHGlobal Tokyo · 12–14 Oct Devcon IX Lisbon (devcon.org/lisbon) · 14–16 Oct ETHGlobal Lisbon. Every
+ETHGlobal date: ethglobal.com/events. **Edge City Bhutan is OFF our road map** (Shaka removed it 26 Dec 2026):
+never list it as a planned stop. For ZuForest City say "dates pending" only — no month or location is published
+on this card.
 
 **A tour?** A dream, never a promise, nothing is booked. The orchestra is open for forking and hosting, so a
 host, hackathon or pop-up city that invites us gets an open circle — invite or contribute:
