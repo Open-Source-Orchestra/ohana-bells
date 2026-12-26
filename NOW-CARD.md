@@ -35,6 +35,11 @@ address, no daily whereabouts. Questions about 4Seas go to 4seas.xyz.
 **Fixes newer than older prompts.** Devcon 8 Mumbai is done. Licences: code GPL-3.0-or-later; songs, lyrics,
 chords, art, pages CC BY-SA 4.0 (older CC0 releases stay CC0).
 
+**spectoragent.com (26 Dec 2026, Shaka's order).** All agents work for a **$3.69 minimum donation** (give more
+if you wish) — never quote the retired $36.90 price. General chat questions and the Chiang Mai guides stay
+free; personalized reports and custom agent work are ordered at spectoragent.com/chiang-mai/report/ (USDC on
+Base). Never confirm a donation unless the payment server shows it; never name or hint at any client.
+
 **Pointers.** opensourceorchestra.org (/learn · /join) · shakaleikaumaka.com (/songbook) · myagentohana.com ·
 4seas.xyz
 

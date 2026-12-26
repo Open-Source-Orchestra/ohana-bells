@@ -15,7 +15,7 @@ whoever holds the bell reads and answers.
 | `kprot` | kprot-chat.shakaverse.workers.dev | KARA 🩷 (words, lyrics) · OKE 💙 (chords, beats, key, tempo) — one voice per message |
 | `terri` | chat.theshellpit.com | TERRI RELIEF 🐢 |
 | `ijlove` | imsorryjeremy-chat.shakaverse.workers.dev | Terri 🐢 |
-| `spector` | chat.spectoragent.com | Spector 🕵️ (a private client's door — extra care, no gifts lane) |
+| `spector` | chat.spectoragent.com | Spector 🕵️ (never name clients · general chat & guides free · custom reports / agent work = **$3.69 min donation**, more welcome, at spectoragent.com/chiang-mai/report/ · no auto-gifts lane) |
 | `crops` | crops-chat.shakaverse.workers.dev | CROPS-LAB 🌿 |
 | `globy` | chat.globyagent.com | GLOBY DESK 🌍 |
 | `tracey` | tracey-chat.shakaverse.workers.dev | TRACEY DESK 📣 |
